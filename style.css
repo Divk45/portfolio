@@ -867,18 +867,18 @@ a:focus-visible, button:focus-visible {
   .hero-figure { width: min(100%, 470px); justify-self: center; }
   .hero-foot { flex-wrap: wrap; min-height: 62px; gap: 8px 16px; padding: 12px 0; font-size: 7px; }
   .hero-foot > span:last-child { display: none; }
-  .section-pad { padding-top: 86px; padding-bottom: 92px; }
+  .section-pad { padding-top: 68px; padding-bottom: 74px; }
   .statement-layout, .section-intro, .notes-heading, .experience-heading,
   .toolkit-heading { display: block; }
   .statement-copy { margin-top: 36px; }
   .statement-bottom { margin-top: 64px; }
   .section-intro > p, .notes-heading > p, .experience-heading > p,
   .toolkit-heading > p { margin-top: 24px; }
-  .section-intro, .notes-heading, .experience-heading, .toolkit-heading { margin-bottom: 48px; }
+  .section-intro, .notes-heading, .experience-heading, .toolkit-heading { margin-bottom: 40px; }
   .project, .project-reverse {
     grid-template-columns: 1fr;
     gap: 20px;
-    padding: 34px 0 42px;
+    padding: 28px 0 34px;
   }
   .project-reverse .project-visual, .project-reverse .project-copy { grid-column: 1; }
   .project-reverse .project-visual { grid-row: 1; }
@@ -918,6 +918,12 @@ a:focus-visible, button:focus-visible {
   .footer > span:nth-child(2) { text-align: right; }
   .footer > a:nth-child(3) { justify-self: start; }
   .footer > span:last-child { justify-self: end; text-align: right; }
+  .js-ready [data-reveal],
+  .js-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 @media (max-width: 480px) {
