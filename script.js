@@ -1,30 +1,77 @@
 const menuButton = document.querySelector('.menu-toggle');
-const nav = menuButton ? document.getElementById(menuButton.getAttribute('aria-controls')) : null;
+const nav = menuButton
+  ? document.getElementById(menuButton.getAttribute('aria-controls'))
+  : null;
+
+const setMenuOpen = (open) => {
+  if (!menuButton || !nav) return;
+  nav.classList.toggle('is-open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.querySelector('.sr-only').textContent = open ? 'Close menu' : 'Open menu';
+};
 
 if (menuButton && nav) {
   menuButton.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.querySelector('.sr-only').textContent = open ? 'Close menu' : 'Open menu';
+    setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
   });
 
   nav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    });
+    link.addEventListener('click', () => setMenuOpen(false));
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+      setMenuOpen(false);
+      menuButton.focus();
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (
+      menuButton.getAttribute('aria-expanded') === 'true' &&
+      !nav.contains(event.target) &&
+      !menuButton.contains(event.target)
+    ) {
+      setMenuOpen(false);
+    }
   });
 }
 
-const sections = [...document.querySelectorAll('main section[id]')];
-const navLinks = [...document.querySelectorAll('.site-nav a')];
-
-if ('IntersectionObserver' in window && sections.length && navLinks.length) {
-  const observer = new IntersectionObserver((entries) => {
+if ('IntersectionObserver' in window) {
+  const revealItems = document.querySelectorAll(
+    '.section-rail, .project, .note-entry, .timeline-entry, .interest-list li'
+  );
+  const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
-      navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
     });
-  }, { rootMargin: '-35% 0px -55% 0px' });
-  sections.forEach((section) => observer.observe(section));
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+
+  revealItems.forEach((item) => {
+    item.setAttribute('data-reveal', '');
+    revealObserver.observe(item);
+  });
+  document.documentElement.classList.add('js-ready');
+
+  const sections = [...document.querySelectorAll('main section[id]')];
+  const navLinks = [...document.querySelectorAll('.primary-nav a')];
+
+  if (sections.length && navLinks.length) {
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((link) => {
+          if (link.getAttribute('href') === `#${entry.target.id}`) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+
+    sections.forEach((section) => sectionObserver.observe(section));
+  }
 }

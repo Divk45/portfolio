@@ -3,130 +3,314 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BytePing is a cybersecurity student and CTF player with research interests in reverse engineering, binary analysis, software security, web, API, ICS/OT, and UAV security.">
-  <meta name="theme-color" content="#f0eee8">
+  <meta name="description" content="Divyanshu Kashyap / BytePing — cybersecurity student exploring reverse engineering, binary analysis, software security and practical research.">
+  <meta name="theme-color" content="#e9e7de">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://byteping.xyz/">
-  <meta property="og:title" content="BytePing / security notes">
-  <meta property="og:description" content="Cybersecurity student and CTF player with interests in reverse engineering, binary analysis, and software security.">
+  <meta property="og:title" content="BYTEPING — Divyanshu Kashyap">
+  <meta property="og:description" content="Understanding what lies beneath the code. Cybersecurity, reverse engineering and field notes by Divyanshu Kashyap.">
   <meta property="og:image" content="https://byteping.xyz/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BytePing / security notes">
-  <meta name="twitter:description" content="Cybersecurity student and CTF player with interests in reverse engineering, binary analysis, and software security.">
+  <meta name="twitter:title" content="BYTEPING — Divyanshu Kashyap">
+  <meta name="twitter:description" content="Understanding what lies beneath the code. Cybersecurity, reverse engineering and field notes by Divyanshu Kashyap.">
   <meta name="twitter:image" content="https://byteping.xyz/og-image.svg">
-  <title>BytePing / security notes</title>
+  <title>BYTEPING — Divyanshu Kashyap</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="paper-noise" aria-hidden="true"></div>
-  <header class="mobile-header">
-    <a href="#top" class="wordmark">byteping<span>.xyz</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
-    <nav id="mobile-site-nav" class="site-nav mobile-site-nav" aria-label="Mobile navigation"><a href="#about">about</a><a href="#achievements">CTF results</a><a href="#work">selected work</a><a href="#writeups">writeups</a><a href="#research">research direction</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="BytePing home"><span class="brand-mark">B<span>/</span></span><span class="brand-name">BYTEPING<span>.XYZ</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><b class="sr-only">Open menu</b>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#field-notes">Field notes</a>
+      <a href="#competitions">Wins</a>
+      <a href="#research">Research</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="masthead-contact" href="mailto:kdivyanshu832@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
   </header>
 
-  <div class="site-layout" id="top">
-    <aside class="sidebar">
-      <div class="sidebar-inner">
-        <a href="#top" class="wordmark">byteping<span>.xyz</span></a>
-        <div class="portrait-wrap"><img src="https://avatars.githubusercontent.com/u/100138011?v=4" alt="BytePing GitHub profile picture" class="portrait"><span class="portrait-mark">BP</span></div>
-        <p class="side-intro">Cybersecurity student and CTF player documenting what I learn about systems, bugs, and the space between them.</p>
-        <div class="side-status"><span></span> currently in Delhi, India</div>
-        <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a class="active" href="#about">about</a><a href="#achievements">CTF results</a><a href="#work">selected work</a><a href="#writeups">writeups</a><a href="#research">research direction</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
-        <div class="side-links"><a href="https://github.com/Divk45" target="_blank" rel="noreferrer">github ↗</a><a href="https://www.linkedin.com/in/kashyap-divyanshu" target="_blank" rel="noreferrer">linkedin ↗</a><a href="mailto:kdivyanshu832@gmail.com">email ↗</a></div>
-        <div class="side-footer"><span>© 2026 byteping</span><span>built by hand</span></div>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-topline">
+        <span class="eyebrow"><span class="signal-dot"></span> Independent security practice</span>
+        <span class="eyebrow">Delhi, India <span class="hero-year">/ 2026</span></span>
       </div>
-    </aside>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="hero-name">DIVYANSHU KASHYAP <span>— BYTEPING</span></p>
+          <h1 id="hero-title">Understanding<br>what lies <em>beneath<br>the code.</em></h1>
+          <p class="hero-lede">A cybersecurity student interested in reverse engineering, binary analysis, software security and the intersection of human reasoning and artificial intelligence.</p>
+          <a class="text-link hero-link" href="#statement">A little about how I think <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/execution-map.svg" alt="Conceptual software-analysis diagram, tracing bytes through instructions and control flow to observed behaviour">
+          <figcaption><span>FIG. 01</span> A way of looking closer <span class="figure-type">CONCEPTUAL DIAGRAM</span></figcaption>
+        </figure>
+      </div>
+      <div class="hero-foot">
+        <span>CYBERSECURITY <i>·</i> NFSU DELHI <i>·</i> INDIA</span>
+        <a href="#work">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+        <span>REVERSE ENGINEERING / BINARY ANALYSIS</span>
+      </div>
+    </section>
 
-    <main class="content">
-      <section id="about" class="intro content-block">
-        <p class="kicker">/ about.txt</p>
-        <h1>Security work,<br><i>without the theatre.</i></h1>
-        <p class="lede">I’m BytePing, a cybersecurity student at NFSU Delhi and CTF player with Rudra_Root. I investigate how software works beneath the surface through reverse engineering, binary analysis, and practical security research, while continuing to explore web, API, network, and embedded systems security.</p>
-        <div class="intro-meta"><span>looking for</span><strong>VAPT · application security · API security</strong></div>
-      </section>
+    <section class="statement section-pad" id="statement" aria-labelledby="statement-title">
+      <div class="section-rail"><span>01</span><span>POINT OF VIEW</span><span>—</span></div>
+      <div class="statement-layout">
+        <h2 id="statement-title">The interesting part is usually <em>underneath.</em></h2>
+        <div class="statement-copy">
+          <p>I’m drawn to what happens beneath an interface: how software is put together, how a system behaves, where its assumptions break, and what can be learned by carefully taking it apart.</p>
+          <p>Security, for me, is a way to ask better questions about the things we build—and then follow the evidence.</p>
+          <div class="method-line" aria-label="A way of investigating">
+            <span><b>01</b> Observe</span><i></i><span><b>02</b> Trace</span><i></i><span><b>03</b> Understand</span>
+          </div>
+        </div>
+      </div>
+      <div class="statement-bottom"><span>PERSONAL RESEARCH DIRECTION</span><span>CURIOUS BY DEFAULT / PRECISE BY PRACTICE</span></div>
+    </section>
 
-      <section id="achievements" class="content-block achievements">
-        <div class="block-heading"><p class="kicker">/ competition log</p><span>team results, clearly credited</span></div>
-        <article class="achievement-feature">
-          <div class="achievement-topline"><span>team achievement</span><span>finals / 2026</span></div>
-          <h2>CRACCON Cyber War 2026</h2>
-          <p class="achievement-team">Team · <strong>Ek Vuln Do Exploit</strong></p>
-          <div class="achievement-awards">
-            <div><span>overall result</span><strong>1st Place Overall</strong></div>
-            <div><span>team recognition</span><strong>Best Red Team</strong></div>
-            <div><span>certificate held · not publicly shared</span><strong>Certificate of Participation</strong></div>
+    <section class="work-section section-pad" id="work" aria-labelledby="work-title">
+      <div class="section-rail"><span>02</span><span>SELECTED WORK</span><span>FOUR PROJECTS</span></div>
+      <div class="section-intro">
+        <h2 id="work-title">Things I’ve been<br><em>building and studying.</em></h2>
+        <p>Projects across industrial systems, UAV security and small autonomous machines. Short records of what exists—not promises dressed up as results.</p>
+      </div>
+
+      <article class="project project-feature">
+        <figure class="project-visual">
+          <img src="assets/work-icstwin.svg" alt="Concept schematic of an industrial control network with network node, switch, firewall and PLC logic">
+          <figcaption><span>01 / SYSTEM MODEL</span><span>CONCEPT SCHEMATIC</span></figcaption>
+        </figure>
+        <div class="project-copy">
+          <div class="project-meta"><span>ICS / OT</span><span>IN PROGRESS</span></div>
+          <h3>ICSTwin</h3>
+          <p>A virtual twin of an industrial control network with switches, firewalls, and PLC logic. Planned next: simulated Modbus, DNP3, and IEC 61850 attacks and mapping to India’s CEA 2026 power-sector cybersecurity requirements.</p>
+          <div class="tag-list"><span>Industrial control</span><span>Network modelling</span><span>PLC logic</span></div>
+          <a class="project-record-link" href="projects/icstwin/">OPEN PROJECT RECORD <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project-reverse">
+        <figure class="project-visual">
+          <img src="assets/work-uav-auth.svg" alt="Concept diagram of proposed UAV command-link authentication using RF fingerprinting, CNN, Dilithium signatures and MAVLink">
+          <figcaption><span>02 / AUTHENTICATION FLOW</span><span>DESIGN SCHEMATIC</span></figcaption>
+        </figure>
+        <div class="project-copy">
+          <div class="project-meta"><span>UAV SECURITY</span><span>DESIGNING</span></div>
+          <h3>MAVLink UAV<br>authentication</h3>
+          <p>Designing a MAVLink-integrated dual-layer authentication system: CNN-based RF fingerprinting plus CRYSTALS-Dilithium signatures. The design will be evaluated against a 20–100 ms real-time budget.</p>
+          <div class="tag-list"><span>MAVLink</span><span>CNN / RF</span><span>CRYSTALS-Dilithium</span></div>
+          <a class="project-record-link" href="projects/uav-authentication/">OPEN PROJECT RECORD <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project-feature">
+        <figure class="project-visual">
+          <img src="assets/work-autonomous-vehicle.svg" alt="System sketch showing vision input, OpenCV lane detection, path planning, ultrasonic obstacle sensing and motor feedback">
+          <figcaption><span>03 / FEEDBACK LOOP</span><span>PROTOTYPE SKETCH</span></figcaption>
+        </figure>
+        <div class="project-copy">
+          <div class="project-meta"><span>ROBOTICS</span><span>2023</span></div>
+          <h3>Autonomous<br>navigation vehicle</h3>
+          <p>Raspberry Pi 3B prototype with OpenCV lane detection, path planning, and ultrasonic obstacle avoidance through a motor-speed feedback loop.</p>
+          <div class="tag-list"><span>Raspberry Pi 3B</span><span>OpenCV</span><span>Ultrasonic sensing</span></div>
+          <a class="project-record-link" href="projects/autonomous-vehicle/">OPEN PROJECT RECORD <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project-reverse project-last">
+        <figure class="project-visual">
+          <img src="assets/work-line-robot.svg" alt="Control sketch of IR reflectivity sensors feeding an Arduino UNO and L298 motor driver">
+          <figcaption><span>04 / CONTROL PATH</span><span>BUILD SKETCH</span></figcaption>
+        </figure>
+        <div class="project-copy">
+          <div class="project-meta"><span>ROBOTICS</span><span>2022</span></div>
+          <h3>Line following<br>robot</h3>
+          <p>Arduino UNO build using IR sensors, an L298 motor driver, and a custom control script reading infrared reflectivity.</p>
+          <div class="tag-list"><span>Arduino UNO</span><span>IR sensors</span><span>L298</span></div>
+          <a class="project-record-link" href="projects/line-following-robot/">OPEN PROJECT RECORD <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <p class="project-note"><span>PROJECT RECORDS</span> These diagrams are explanatory schematics, not photographs or captured project interfaces.</p>
+    </section>
+
+    <section class="field-notes section-pad" id="field-notes" aria-labelledby="notes-title">
+      <span class="anchor-alias" id="writeups" aria-hidden="true"></span>
+      <div class="section-rail"><span>03</span><span>FIELD NOTES</span><span>CTF WRITE-UPS</span></div>
+      <div class="notes-heading">
+        <h2 id="notes-title">Work worth<br><em>writing down.</em></h2>
+        <p>Challenge reports, technical details and the trail of reasoning. Original write-ups remain at their source.</p>
+      </div>
+      <div class="notes-list">
+        <article class="note-entry">
+          <div class="note-index">W<span>01</span></div>
+          <div class="note-main">
+            <div class="note-meta"><span>CTF WRITE-UP</span><span>WEB / NATIVE / FORENSICS</span></div>
+            <h3><a href="https://github.com/Divk45/MythX-CTF-Writeup" target="_blank" rel="noreferrer">MythX CTF <span aria-hidden="true">↗</span></a></h3>
+            <p>31 challenges across prototype pollution, weak JWT secrets, SSTI, IDOR, mass assignment, path traversal, command injection, native exploitation, steganography, forensics, and OSINT.</p>
+            <div class="tag-list"><span>Web security</span><span>Native exploitation</span><span>Forensics</span><span>OSINT</span></div>
           </div>
-          <p class="achievement-credit">Both results are team achievements from the CRACCON Cyber War 2026 finals.</p>
-          <div class="achievement-details">
-            <div class="achievement-placeholder"><b>Competition format</b><span>Attack-defense CTF.</span></div>
-            <div class="achievement-placeholder"><b>My role and contributions</b><span>I played on the attack side, attacking other teams.</span></div>
-            <div class="achievement-placeholder"><b>Challenges, tools, and methods</b><span>Add only the challenges and techniques you personally worked on.</span></div>
-            <div class="achievement-placeholder"><b>Team coordination</b><span>Add verified details about how the team coordinated.</span></div>
-          </div>
+          <a class="note-open" href="https://github.com/Divk45/MythX-CTF-Writeup" target="_blank" rel="noreferrer" aria-label="Read the MythX CTF write-up">READ <span aria-hidden="true">↗</span></a>
         </article>
-        <div class="achievement-history">
-          <div class="achievement-history-heading"><h3>Other competition placements</h3><span>team leader · Rudra_Root</span></div>
-          <ol class="achievement-results">
-            <li><span>1st place</span><strong>MYTHX</strong></li>
-            <li><span>2nd place</span><strong>KASHI</strong></li>
-            <li><span>3rd place</span><strong>RAD CTF</strong></li>
-          </ol>
+        <article class="note-entry">
+          <div class="note-index">W<span>02</span></div>
+          <div class="note-main">
+            <div class="note-meta"><span>CTF WRITE-UP</span><span>CRYPTO / REVERSE ENGINEERING</span></div>
+            <h3><a href="https://github.com/Divk45/RAD-CTF-Writeup" target="_blank" rel="noreferrer">RAD CTF <span aria-hidden="true">↗</span></a></h3>
+            <p>Credential leakage, AES token forgery, Shamir secret sharing, zsteg, zero-width characters, Ghidra, ptrace bypass, DNS exfiltration, and timing-jitter covert channels.</p>
+            <div class="tag-list"><span>Cryptography</span><span>Ghidra</span><span>Steganography</span><span>Systems</span></div>
+          </div>
+          <a class="note-open" href="https://github.com/Divk45/RAD-CTF-Writeup" target="_blank" rel="noreferrer" aria-label="Read the RAD CTF write-up">READ <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="notes-foot"><span>NO MADE-UP ARTICLES</span><span>NO BROKEN WRITE-UP LINKS</span><span>JUST THE WORK THAT EXISTS</span></div>
+    </section>
+
+    <section class="competitions section-pad" id="competitions" aria-labelledby="competitions-title">
+      <span class="anchor-alias" id="achievements" aria-hidden="true"></span>
+      <div class="section-rail"><span>04</span><span>COMPETITIVE SECURITY</span><span>TEAM RESULTS</span></div>
+      <div class="competition-feature">
+        <div class="competition-copy">
+          <div class="competition-meta"><span>FINALS / 2026</span><span>ATTACK &amp; DEFENSE</span></div>
+          <p class="competition-kicker">TEAM ACHIEVEMENT</p>
+          <h2 id="competitions-title">CRACCON<br><em>Cyber War.</em></h2>
+          <p class="team-name">TEAM <strong>Ek Vuln Do Exploit</strong></p>
+          <p class="competition-context">Our team competed in the final stage of CRACCON Cyber War 2026, an attack-and-defense CTF.</p>
+          <div class="competition-awards">
+            <div><span>OVERALL RESULT</span><strong>1st Place Overall</strong></div>
+            <div><span>TEAM RECOGNITION</span><strong>Best Performing<br>Red Team</strong></div>
+          </div>
+          <p class="individual-role"><span>MY ROLE</span> Played on attack, targeting other teams.</p>
+          <p class="certificate-note">Certificate of Participation held; not publicly shared.</p>
         </div>
-      </section>
-
-      <section id="work" class="content-block">
-        <div class="block-heading"><p class="kicker">/ selected work</p><span>projects + prototypes · internships listed separately</span></div>
-        <div class="work-list">
-          <article class="work-item"><div class="work-no">01</div><div><h2>ICSTwin</h2><p>A virtual twin of an industrial control network with switches, firewalls, and PLC logic. Planned next: simulated Modbus, DNP3, and IEC 61850 attacks and mapping to India’s CEA 2026 power-sector cybersecurity requirements.</p><div class="labels"><span>in progress</span><span>ICS / OT</span></div></div></article>
-          <article class="work-item"><div class="work-no">02</div><div><h2>UAV command-link authentication</h2><p>Designing a MAVLink-integrated dual-layer authentication system: CNN-based RF fingerprinting plus CRYSTALS-Dilithium signatures. The design will be evaluated against a 20–100 ms real-time budget.</p><div class="labels"><span>in progress</span><span>UAV</span><span>post-quantum</span></div></div></article>
-          <article class="work-item"><div class="work-no">03</div><div><h2>Autonomous navigation vehicle</h2><p>Raspberry Pi 3B prototype with OpenCV lane detection, path planning, and ultrasonic obstacle avoidance through a motor-speed feedback loop.</p><div class="labels"><span>2023</span><span>OpenCV</span></div></div></article>
-          <article class="work-item"><div class="work-no">04</div><div><h2>Line following robot</h2><p>Arduino UNO build using IR sensors, an L298 motor driver, and a custom control script reading infrared reflectivity.</p><div class="labels"><span>2022</span><span>Arduino</span></div></div></article>
+        <div class="competition-art" aria-hidden="true">
+          <div class="art-corner">RESULT<br>01 / 01</div>
+          <svg viewBox="0 0 360 440" role="presentation">
+            <path d="M180 31 208 87l62 9-45 44 11 62-56-29-56 29 11-62-45-44 62-9z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M180 70v222M67 181h226M100 101l160 160M260 101 100 261" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+            <circle cx="180" cy="181" r="115" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 8"/>
+            <circle cx="180" cy="181" r="79" fill="none" stroke="currentColor" stroke-width="1"/>
+            <circle cx="180" cy="181" r="45" fill="currentColor" opacity=".08"/>
+            <path d="M154 177h52m-44-13h36m-30 26h24" stroke="currentColor" stroke-width="2"/>
+            <circle cx="180" cy="181" r="5" fill="currentColor"/>
+            <text x="180" y="350" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="12" letter-spacing="3">TEAM / EK VULN DO EXPLOIT</text>
+            <text x="180" y="375" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="10" opacity=".7">FINAL STAGE · TEAM RESULT</text>
+          </svg>
+          <div class="art-caption"><span>EK VULN DO EXPLOIT</span><span>TEAM / 2026</span></div>
         </div>
-      </section>
+      </div>
+      <div class="other-results-heading"><h3>More results from the field</h3><span>TEAM LEADER / RUDRA_ROOT</span></div>
+      <div class="other-results">
+        <article class="result-card">
+          <div class="result-rank"><strong>1<sup>ST</sup></strong><span>PLACE</span></div>
+          <div class="result-detail"><span>CTF RESULT</span><h4>MythX CTF</h4><p>Team result · Rudra_Root</p><a href="https://github.com/Divk45/MythX-CTF-Writeup" target="_blank" rel="noreferrer">READ WRITE-UP <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="result-card">
+          <div class="result-rank"><strong>2<sup>ND</sup></strong><span>PLACE</span></div>
+          <div class="result-detail"><span>CTF RESULT</span><h4>Kashi CTF</h4><p>Team result · Rudra_Root</p></div>
+        </article>
+        <article class="result-card">
+          <div class="result-rank"><strong>3<sup>RD</sup></strong><span>PLACE</span></div>
+          <div class="result-detail"><span>CTF RESULT</span><h4>RAD CTF</h4><p>Team result · Rudra_Root</p><a href="https://github.com/Divk45/RAD-CTF-Writeup" target="_blank" rel="noreferrer">READ WRITE-UP <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
 
-      <section id="research" class="content-block research">
-        <div class="block-heading"><p class="kicker">/ research direction</p><span>interests, not claims of completed research</span></div>
-        <p class="research-intro">Questions I want to investigate through hands-on security work:</p>
-        <ul class="research-list">
-          <li><span>01</span>Binary Analysis</li>
-          <li><span>02</span>Software Reverse Engineering</li>
-          <li><span>03</span>Program Analysis and Decompilation</li>
-          <li><span>04</span>Human + LLM Reverse Engineering</li>
-          <li><span>05</span>LLM Security and Defenses</li>
-          <li><span>06</span>Software Security</li>
-        </ul>
-      </section>
+    <section class="experience section-pad" id="experience" aria-labelledby="experience-title">
+      <div class="section-rail"><span>05</span><span>EXPERIENCE</span><span>SELECTED RECORD</span></div>
+      <div class="experience-heading">
+        <h2 id="experience-title">Learning in<br><em>different environments.</em></h2>
+        <p>Research, applied data work and community contributions—kept distinct from my independent projects.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-entry">
+          <time>2026</time><span class="timeline-marker" aria-hidden="true"></span>
+          <div><p class="timeline-org"><strong>BPR&amp;D</strong><span> / Modernization Division</span></p><h3>Research</h3><p>Researched how AI is used in surveillance technology: drones/UAVs, CCTV video analytics, facial recognition, and GIS mapping. Wrote a technical report.</p></div>
+          <span class="timeline-type">RESEARCH</span>
+        </article>
+        <article class="timeline-entry">
+          <time>2025</time><span class="timeline-marker" aria-hidden="true"></span>
+          <div><p class="timeline-org"><strong>VOIS</strong><span> / Edunet Foundation</span></p><h3>Conversational data analysis intern</h3><p>Used an LLM to automate analysis of unstructured datasets, generate inferences, and explore trends and relationships between entities.</p></div>
+          <span class="timeline-type">INTERNSHIP</span>
+        </article>
+        <article class="timeline-entry">
+          <time>CURRENT</time><span class="timeline-marker" aria-hidden="true"></span>
+          <div><p class="timeline-org"><strong>BSides Dehradun</strong></p><h3>Core team member</h3><p>Currently participating as a core team member in BSides Dehradun.</p></div>
+          <span class="timeline-type">COMMUNITY</span>
+        </article>
+        <article class="timeline-entry">
+          <time>2025<br>/ 2024</time><span class="timeline-marker" aria-hidden="true"></span>
+          <div><p class="timeline-org"><strong>BSides Dehradun 0x02</strong><span> / NFSU Delhi</span></p><h3>Community volunteering</h3><p>Design team volunteer at BSides Dehradun 0x02 and Cyber Security Awareness Month at NFSU Delhi.</p></div>
+          <span class="timeline-type">VOLUNTEERING</span>
+        </article>
+      </div>
+    </section>
 
-      <section id="writeups" class="content-block">
-        <div class="block-heading"><p class="kicker">/ field notes</p><span>step-by-step / root cause included</span></div>
-        <div class="writeup-list">
-          <a class="writeup-item" href="https://github.com/Divk45/MythX-CTF-Writeup" target="_blank" rel="noreferrer"><span class="writeup-no">W01</span><div><h2>MythX CTF</h2><p>31 challenges across prototype pollution, weak JWT secrets, SSTI, IDOR, mass assignment, path traversal, command injection, native exploitation, steganography, forensics, and OSINT.</p></div><span class="arrow">↗</span></a>
-          <div class="writeup-item muted-item"><span class="writeup-no">W02</span><div><h2>CRACCON Cyber War 2026</h2><p>19 challenges covering SSRF to AWS metadata, IAM escalation, S3 enumeration, Lambda secrets, SQLi, IDOR, JWT, signed RPC mass assignment, reverse engineering, and Git-history recovery.</p><small>public link not supplied</small></div></div>
-          <a class="writeup-item" href="https://github.com/Divk45/RAD-CTF-Writeup" target="_blank" rel="noreferrer"><span class="writeup-no">W03</span><div><h2>RAD CTF</h2><p>Credential leakage, AES token forgery, Shamir secret sharing, zsteg, zero-width characters, Ghidra, ptrace bypass, DNS exfiltration, and timing-jitter covert channels.</p></div><span class="arrow">↗</span></a>
+    <section class="research section-pad" id="research" aria-labelledby="research-title">
+      <div class="section-rail"><span>06</span><span>RESEARCH INTERESTS</span><span>AREAS TO EXPLORE</span></div>
+      <div class="research-heading">
+        <p class="research-note">An emerging direction<br>— not a list of credentials.</p>
+        <h2 id="research-title">Questions I want<br>to spend time <em>with.</em></h2>
+      </div>
+      <ol class="interest-list">
+        <li><span>01</span><strong>Binary Analysis</strong><i>01 / 06</i></li>
+        <li><span>02</span><strong>Software Reverse Engineering</strong><i>02 / 06</i></li>
+        <li><span>03</span><strong>Program Analysis &amp; Decompilation</strong><i>03 / 06</i></li>
+        <li><span>04</span><strong>Human + LLM Reverse Engineering</strong><i>04 / 06</i></li>
+        <li><span>05</span><strong>LLM Security &amp; Defenses</strong><i>05 / 06</i></li>
+        <li><span>06</span><strong>Software Security</strong><i>06 / 06</i></li>
+      </ol>
+      <p class="research-footnote">These are research interests and intended areas of exploration, not claims of established expertise or published research.</p>
+    </section>
+
+    <section class="toolkit section-pad" id="toolkit" aria-labelledby="toolkit-title">
+      <div class="section-rail"><span>07</span><span>TOOLKIT</span><span>TOOLS / LANGUAGES / SYSTEMS</span></div>
+      <div class="toolkit-heading"><h2 id="toolkit-title">Things I use<br><em>and study.</em></h2><p>No score bars. Just the tools and technologies already in my practice.</p></div>
+      <div class="toolkit-list">
+        <div class="toolkit-row"><h3>Web / API</h3><p>OWASP Top 10, IDOR, JWT attacks, SQLi, SSTI, SSRF, command injection, path traversal, mass assignment, prototype pollution.</p></div>
+        <div class="toolkit-row"><h3>Security tools</h3><p>Burp Suite, Nmap, Wireshark, Metasploit, OWASP ZAP, OpenVAS, Hashcat, Ghidra, GDB, Pwntools.</p></div>
+        <div class="toolkit-row"><h3>Systems</h3><p>HTTP/HTTPS, TCP/IP, DNS, Linux/Kali, Bash, REST, GraphQL, Git/GitHub, AWS IAM, S3, Lambda.</p></div>
+        <div class="toolkit-row"><h3>Code / data</h3><p>Python, C, C++, Java, .NET, R, SQL, Node.js, OpenCV, NumPy, Pandas, TensorFlow, SciPy, Matplotlib.</p></div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="section-rail"><span>08</span><span>ABOUT</span><span>DIVYANSHU / BYTEPING</span></div>
+      <div class="about-layout">
+        <figure class="about-portrait">
+          <img src="assets/byteping-profile.png" alt="Ghost of Tsushima artwork used as the BYTEPING profile image" width="768" height="606" loading="lazy" decoding="async">
+          <figcaption><span>PROFILE</span><span>DELHI, INDIA</span></figcaption>
+        </figure>
+        <div class="about-copy">
+          <h2 id="about-title">A student, a notebook,<br><em>many open questions.</em></h2>
+          <p>I’m Divyanshu Kashyap, also known as BytePing. I study cybersecurity at NFSU Delhi, compete in CTFs with Rudra_Root, and document what I learn about systems, bugs, and the space between them.</p>
+          <p>My current interests are reverse engineering, binary analysis, program analysis, and software security—including questions at the intersection of people and language models. I also spend time understanding how web applications, APIs, networks, and embedded systems break.</p>
+          <div class="about-meta"><span>BASED IN</span><strong>Delhi, India</strong><span>STUDYING</span><strong>Cybersecurity / NFSU Delhi</strong><span>LOOKING FOR</span><strong>VAPT / Application security / API security</strong></div>
+          <div class="social-links" id="contact">
+            <a href="https://github.com/Divk45" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/kashyap-divyanshu" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="mailto:kdivyanshu832@gmail.com">Email <span aria-hidden="true">↗</span></a>
+            <a href="https://tryhackme.com/p/BytePing" target="_blank" rel="noreferrer">TryHackMe <span aria-hidden="true">↗</span></a>
+            <a href="https://ctftime.org/team/404647" target="_blank" rel="noreferrer">CTFTime <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-      </section>
+      </div>
+      <div class="closing-line"><span>UNDERSTAND THE SYSTEM.</span><span>FOLLOW THE EVIDENCE.</span><span>WRITE IT DOWN.</span></div>
+    </section>
+  </main>
 
-      <section id="experience" class="content-block experience">
-        <div class="block-heading"><p class="kicker">/ experience.log</p><span>what I’ve been doing</span></div>
-        <div class="experience-row"><time>2026</time><div><h2>BPR&amp;D / Modernization Division</h2><p>Researched how AI is used in surveillance technology: drones/UAVs, CCTV video analytics, facial recognition, and GIS mapping. Wrote a technical report.</p></div></div>
-        <div class="experience-row"><time>2025</time><div><h2>VOIS / Edunet Foundation</h2><p>Conversational data analysis intern. Used an LLM to automate analysis of unstructured datasets, generate inferences, and explore trends and relationships between entities.</p></div></div>
-        <div class="experience-row"><time>2025<br>2024</time><div><h2>Community</h2><p>Design team volunteer at BSides Dehradun 0x02 and Cyber Security Awareness Month at NFSU Delhi.</p></div></div>
-      </section>
-
-      <section class="content-block stack">
-        <div class="block-heading"><p class="kicker">/ toolkit</p><span>things I use and study</span></div>
-        <div class="stack-grid"><div><b>web / api</b><p>OWASP Top 10, IDOR, JWT attacks, SQLi, SSTI, SSRF, command injection, path traversal, mass assignment, prototype pollution.</p></div><div><b>tools</b><p>Burp Suite, Nmap, Wireshark, Metasploit, OWASP ZAP, OpenVAS, Hashcat, Ghidra, GDB, Pwntools.</p></div><div><b>systems</b><p>HTTP/HTTPS, TCP/IP, DNS, Linux/Kali, Bash, REST, GraphQL, Git/GitHub, AWS IAM, S3, Lambda.</p></div><div><b>code / data</b><p>Python, C, C++, Java, .NET, R, SQL, Node.js, OpenCV, NumPy, Pandas, TensorFlow, SciPy, Matplotlib.</p></div></div>
-      </section>
-
-      <section id="contact" class="contact content-block"><p class="kicker">/ contact</p><h2>Want to talk about<br><i>security?</i></h2><p>Internships, collaboration, CTFs, or a technical rabbit hole.</p><a class="contact-email" href="mailto:kdivyanshu832@gmail.com">kdivyanshu832@gmail.com ↗</a><div class="contact-links"><a href="https://tryhackme.com/p/BytePing" target="_blank" rel="noreferrer">TryHackMe</a><a href="https://ctftime.org/team/404647" target="_blank" rel="noreferrer">CTFTime</a><a href="https://www.linkedin.com/in/kashyap-divyanshu" target="_blank" rel="noreferrer">LinkedIn</a></div></section>
-      <footer class="content-footer"><span>byteping.xyz</span><span>no tracking / no newsletter / just notes</span></footer>
-    </main>
-  </div>
+  <footer class="footer">
+    <a class="footer-brand" href="#top">BYTEPING<span>.XYZ</span></a>
+    <span>NO TRACKING / NO NEWSLETTER / JUST NOTES</span>
+    <a href="#top">BACK TO TOP ↑</a>
+    <span>© 2026 DIVYANSHU KASHYAP</span>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
