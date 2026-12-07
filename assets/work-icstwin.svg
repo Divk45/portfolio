@@ -1,27 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
   <title id="title">ICSTwin network schematic</title>
-  <desc id="desc">Illustrative industrial control network with a switch, firewall, and PLC logic.</desc>
-  <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d8d5ca"/></pattern></defs>
-  <rect width="900" height="600" fill="#e7e5dc"/><rect width="900" height="600" fill="url(#grid)" opacity=".55"/>
+  <desc id="desc">Illustrative industrial control network with a virtual network, switch, firewall, and PLC logic connected in sequence.</desc>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#d8d5ca"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8" fill="none" stroke="#b34b34" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="900" height="600" fill="#e7e5dc"/>
+  <rect width="900" height="600" fill="url(#grid)" opacity=".55"/>
   <text x="42" y="49" fill="#b34b34" font-family="monospace" font-size="12" letter-spacing="2">MODEL / ICS TWIN</text>
   <text x="858" y="49" text-anchor="end" fill="#6a6b63" font-family="monospace" font-size="11">CONCEPT SCHEMATIC</text>
-  <path d="M182 287h103m112 0h102m112 0h100M339 330v81h141m176-124v-92h-175" fill="none" stroke="#454740" stroke-width="2"/>
-  <path d="M190 287h92m116 0h95m116 0h93" fill="none" stroke="#b34b34" stroke-width="2" stroke-dasharray="5 8"/>
+
+  <g fill="none" stroke="#b34b34" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 296H260"/>
+    <path d="M432 296H472"/>
+    <path d="M644 296H684"/>
+  </g>
   <g fill="#f3f1e9" stroke="#33352f" stroke-width="2">
-    <rect x="68" y="235" width="116" height="104"/>
-    <rect x="285" y="235" width="112" height="104"/>
-    <rect x="499" y="235" width="112" height="104"/>
-    <rect x="711" y="235" width="120" height="104"/>
-    <rect x="480" y="411" width="140" height="102"/>
+    <rect x="48" y="240" width="172" height="112"/>
+    <rect x="260" y="240" width="172" height="112"/>
+    <rect x="472" y="240" width="172" height="112"/>
+    <rect x="684" y="240" width="172" height="112"/>
   </g>
   <g fill="#33352f" font-family="monospace" text-anchor="middle">
-    <text x="126" y="276" font-size="13">NETWORK NODE</text><text x="126" y="301" font-size="10">virtual network</text>
-    <text x="341" y="276" font-size="13">SWITCH</text><text x="341" y="301" font-size="10">network layer</text>
-    <text x="555" y="276" font-size="13">FIREWALL</text><text x="555" y="301" font-size="10">traffic boundary</text>
-    <text x="771" y="276" font-size="13">PLC</text><text x="771" y="301" font-size="10">control logic</text>
-    <text x="550" y="449" font-size="13">PLC LOGIC</text><text x="550" y="474" font-size="10">control model</text>
+    <text x="134" y="281" font-size="13">VIRTUAL NETWORK</text>
+    <text x="134" y="309" font-size="10">network model</text>
+    <text x="346" y="281" font-size="13">SWITCH</text>
+    <text x="346" y="309" font-size="10">network layer</text>
+    <text x="558" y="281" font-size="13">FIREWALL</text>
+    <text x="558" y="309" font-size="10">traffic boundary</text>
+    <text x="770" y="281" font-size="13">PLC LOGIC</text>
+    <text x="770" y="309" font-size="10">control layer</text>
   </g>
-  <g fill="#b34b34"><circle cx="184" cy="287" r="5"/><circle cx="397" cy="287" r="5"/><circle cx="611" cy="287" r="5"/><circle cx="550" cy="411" r="5"/></g>
-  <path d="M66 546h765" stroke="#aaa89d"/>
-  <text x="67" y="571" fill="#66675f" font-family="monospace" font-size="11">SWITCHES / FIREWALLS / PLC LOGIC</text>
+  <path d="M48 417H856" stroke="#aaa89d"/>
+  <text x="48" y="452" fill="#66675f" font-family="monospace" font-size="11">SWITCHES / FIREWALLS / PLC LOGIC</text>
+  <text x="48" y="480" fill="#66675f" font-family="monospace" font-size="10">CONNECTED COMPONENTS IN AN INDUSTRIAL CONTROL NETWORK TWIN</text>
 </svg>

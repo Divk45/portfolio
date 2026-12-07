@@ -5,8 +5,8 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#42443d" stroke-width="1"/>
     </pattern>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-      <path d="M0 0 8 4 0 8" fill="none" stroke="#d86549" stroke-width="1.5"/>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+    <path d="M0 0 8 4 0 8" fill="none" stroke="#d86549" stroke-width="1.5"/>
     </marker>
   </defs>
   <rect x="1" y="1" width="758" height="758" fill="#20221d" stroke="#55574f"/>
@@ -20,32 +20,26 @@
     <text x="492" y="157">CONTROL FLOW</text><text x="650" y="157">BEHAVIOUR</text>
   </g>
   <g stroke="#d86549" fill="none" stroke-width="1.5" marker-end="url(#arrow)">
-    <path d="M144 238H225"/><path d="M345 238H427"/><path d="M542 238H601"/>
-    <path d="M495 354v86h-190v58"/><path d="M300 526H525v-72"/>
-    <path d="M148 554v-102h73"/>
+    <path d="M144 238H224"/><path d="M346 238H426"/><path d="M544 238H600"/>
+    <path d="M485 288V390H160V479"/>
+    <path d="M250 526H290"/><path d="M470 526H510"/>
   </g>
   <g fill="#292b25" stroke="#74756a">
     <rect x="67" y="188" width="77" height="100"/>
     <rect x="224" y="188" width="122" height="100"/>
     <rect x="426" y="188" width="118" height="100"/>
     <rect x="600" y="188" width="104" height="100"/>
-    <rect x="218" y="479" width="164" height="94"/>
-    <rect x="525" y="479" width="151" height="94"/>
+    <rect x="70" y="479" width="180" height="94"/>
+    <rect x="290" y="479" width="180" height="94"/>
+    <rect x="510" y="479" width="180" height="94"/>
   </g>
   <g fill="#e9e7dc" font-family="monospace" font-size="13">
     <text x="82" y="220">7F 45 4C</text><text x="82" y="246">02 01 01</text><text x="82" y="272">00 00 00</text>
     <text x="241" y="222">mov  rax,</text><text x="241" y="246">call parse</text><text x="241" y="270">test rax,</text>
     <text x="446" y="225">entry</text><text x="446" y="251">  ├─ branch</text><text x="446" y="275">  └─ return</text>
     <text x="619" y="235">observe</text><text x="619" y="258">runtime</text>
-    <text x="235" y="515">FORM A HYPOTHESIS</text><text x="235" y="542" fill="#b9b9ae" font-size="11">follow the path</text>
-    <text x="544" y="515">WRITE IT DOWN</text><text x="544" y="542" fill="#b9b9ae" font-size="11">keep the evidence</text>
-  </g>
-  <g fill="#d86549">
-    <circle cx="144" cy="238" r="4"/><circle cx="346" cy="238" r="4"/>
-    <circle cx="544" cy="238" r="4"/><circle cx="495" cy="354" r="4"/>
-    <circle cx="300" cy="479" r="4"/>
-  </g>
-  <g stroke="#d86549" fill="none" opacity=".8">
-    <circle cx="494" cy="353" r="20"/><circle cx="494" cy="353" r="35" stroke-dasharray="2 6"/>
+    <text x="160" y="515" text-anchor="middle">FORM A HYPOTHESIS</text><text x="160" y="542" text-anchor="middle" fill="#b9b9ae" font-size="11">start with a question</text>
+    <text x="380" y="515" text-anchor="middle">TRACE THE PATH</text><text x="380" y="542" text-anchor="middle" fill="#b9b9ae" font-size="11">follow the evidence</text>
+    <text x="600" y="515" text-anchor="middle">WRITE IT DOWN</text><text x="600" y="542" text-anchor="middle" fill="#b9b9ae" font-size="11">record what you learn</text>
   </g>
 </svg>
