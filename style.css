@@ -10,17 +10,22 @@
 .achievement-awards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:35px}
 .achievement-awards div{border-top:1px solid #555750;padding-top:13px}
 .achievement-awards div:nth-child(3){grid-column:1/-1}
-.achievement-awards span,.prior-results>span{display:block;color:#aeb0a8;font:10px var(--mono);text-transform:uppercase}
+.achievement-awards span{display:block;color:#aeb0a8;font:10px var(--mono);text-transform:uppercase}
 .achievement-awards strong{display:block;color:#ef7059;font-size:clamp(19px,2.4vw,27px);line-height:1.15;margin-top:9px}
 .achievement-credit{font-size:12px;color:#c3c4bd;margin:22px 0 0}
 .achievement-details{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#555750;margin-top:31px;border:1px solid #555750}
 .achievement-placeholder{background:var(--dark);padding:14px 15px;min-height:87px}
 .achievement-placeholder b{display:block;color:#ef7059;font:10px var(--mono);text-transform:uppercase;margin-bottom:8px}
 .achievement-placeholder span{display:block;color:#c3c4bd;font-size:12px;line-height:1.45}
-.prior-results{display:flex;align-items:center;gap:17px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:19px;font:10px var(--mono)}
-.prior-results>span{margin-right:auto;color:var(--faint)}
-.prior-results strong{font-weight:500;color:var(--accent)}
-.prior-results em{font-style:normal;color:var(--muted)}
+.achievement-history{border-top:1px solid var(--line);margin-top:30px;padding-top:20px}
+.achievement-history-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.achievement-history-heading h3{margin:0;font-size:18px;font-weight:500;letter-spacing:-.04em}
+.achievement-history-heading>span{color:var(--muted);font:10px var(--mono)}
+.achievement-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}
+.achievement-results li{padding:15px 18px 15px 0;border-bottom:1px solid var(--line)}
+.achievement-results li+li{border-left:1px solid var(--line);padding-left:18px}
+.achievement-results li span{display:block;color:var(--accent);font:10px var(--mono);text-transform:uppercase}
+.achievement-results li strong{display:block;margin-top:7px;font-size:23px;font-weight:500;letter-spacing:-.04em}
 .research-intro{font-size:16px;color:var(--muted);margin:0 0 27px}
 .research-list{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
 .research-list li{display:flex;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);font-size:17px;letter-spacing:-.02em}
@@ -28,4 +33,4 @@
 .research-list li:nth-child(even){padding-left:20px}
 .research-list li span{color:var(--accent);font:10px var(--mono)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-@media(max-width:520px){.achievement-topline{font-size:9px}.achievement-feature h2{margin-top:30px}.achievement-awards,.achievement-details,.research-list{grid-template-columns:1fr}.achievement-awards{gap:15px}.achievement-placeholder{min-height:0}.research-list li:nth-child(n){padding-left:0;padding-right:0}.prior-results{gap:12px}.prior-results>span{width:100%}}
+@media(max-width:520px){.achievement-topline{font-size:9px}.achievement-feature h2{margin-top:30px}.achievement-awards,.achievement-details,.research-list,.achievement-results{grid-template-columns:1fr}.achievement-awards{gap:15px}.achievement-placeholder{min-height:0}.achievement-history-heading{display:block}.achievement-history-heading>span{display:block;margin-top:7px}.achievement-results li+li{border-left:0;padding-left:0}.research-list li:nth-child(n){padding-left:0;padding-right:0}}
