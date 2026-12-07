@@ -466,6 +466,88 @@ button { font: inherit; }
 }
 
 .competitions { background: #dfddd3; }
+.ctf-team-focus {
+  display: grid;
+  grid-template-columns: minmax(240px, .65fr) minmax(0, 1.35fr);
+  gap: clamp(28px, 5vw, 72px);
+  margin-bottom: clamp(38px, 5vw, 64px);
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid var(--line);
+  background: var(--paper-bright);
+}
+.ctf-team-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 36px;
+  padding-right: clamp(16px, 3vw, 38px);
+  border-right: 1px solid var(--line);
+}
+.ctf-team-status > span,
+.ctf-team-status small {
+  display: block;
+  color: var(--muted);
+  font: 8px var(--mono);
+  letter-spacing: .08em;
+}
+.ctf-team-status strong {
+  display: block;
+  margin: 10px 0 8px;
+  font-size: clamp(27px, 3.5vw, 48px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.065em;
+}
+.ctf-team-status strong a {
+  color: var(--ink);
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.ctf-team-status strong a span { color: var(--accent-deep); font: 17px var(--mono); }
+.ctf-team-status strong a:hover { color: var(--accent-deep); }
+.ctf-team-status small { color: var(--accent-deep); }
+.ctf-team-intro > p {
+  max-width: 520px;
+  margin: 0;
+  color: #55574f;
+  font-size: clamp(14px, 1.25vw, 17px);
+  line-height: 1.55;
+}
+.ctf-focus-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.ctf-focus-list li {
+  min-height: 180px;
+  padding: clamp(18px, 2.4vw, 30px);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.ctf-focus-list li > span {
+  display: block;
+  margin-bottom: 32px;
+  color: var(--accent-deep);
+  font: 9px var(--mono);
+  letter-spacing: .08em;
+}
+.ctf-focus-list h3 {
+  margin: 0 0 9px;
+  font: 500 clamp(14px, 1.5vw, 18px) var(--sans);
+  letter-spacing: -.035em;
+}
+.ctf-focus-list p {
+  max-width: 330px;
+  margin: 0;
+  color: #66685f;
+  font-size: 11px;
+  line-height: 1.45;
+}
 .competition-feature {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(300px, .75fr);
@@ -880,10 +962,17 @@ a:focus-visible, button:focus-visible {
     gap: 20px;
     padding: 28px 0 34px;
   }
-  .project-reverse .project-visual, .project-reverse .project-copy { grid-column: 1; }
-  .project-reverse .project-visual { grid-row: 1; }
-  .project-reverse .project-copy { grid-row: 2; }
-  .project-visual img { min-height: 0; }
+  .project .project-copy,
+  .project-reverse .project-copy { grid-column: 1; grid-row: 1; }
+  .project .project-visual,
+  .project-reverse .project-visual { grid-column: 1; grid-row: 2; }
+  .project-visual { aspect-ratio: 900 / 650; }
+  .project-visual img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+  }
   .project h3 { margin-top: 20px; }
   .project-note { display: block; }
   .project-note span { display: block; margin-bottom: 7px; }
@@ -902,6 +991,10 @@ a:focus-visible, button:focus-visible {
   .note-entry { grid-template-columns: 32px minmax(0, 1fr); gap: 12px; padding: 25px 0; }
   .note-open { grid-column: 2; justify-self: start; padding: 2px 0; }
   .competition-feature { grid-template-columns: 1fr; }
+  .ctf-team-focus { grid-template-columns: 1fr; gap: 32px; }
+  .ctf-team-intro { padding-right: 0; padding-bottom: 28px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .ctf-team-intro > p { max-width: 620px; }
+  .ctf-focus-list li { min-height: 165px; }
   .competition-art { min-height: 390px; border-top: 1px solid #44463f; border-left: 0; }
   .competition-copy { padding: 34px 26px 38px; }
   .competition-kicker { margin-top: 48px; }
@@ -955,6 +1048,15 @@ a:focus-visible, button:focus-visible {
   .note-entry .tag-list span { padding: 5px 6px; font-size: 7px; }
   .competition-awards { grid-template-columns: 1fr; gap: 16px; }
   .competition-awards strong br { display: none; }
+  .ctf-team-focus { padding: 20px; }
+  .ctf-team-status strong { font-size: 32px; }
+  .ctf-team-intro { gap: 24px; }
+  .ctf-team-intro > p { font-size: 13px; }
+  .ctf-focus-list { grid-template-columns: 1fr; }
+  .ctf-focus-list li { min-height: 0; }
+  .ctf-focus-list li > span { margin-bottom: 20px; }
+  .ctf-focus-list h3 { font-size: 16px; }
+  .ctf-focus-list p { font-size: 12px; }
   .competition-copy h2 { font-size: 57px; }
   .other-results-heading { display: block; }
   .other-results-heading > span { display: block; margin-top: 8px; }
