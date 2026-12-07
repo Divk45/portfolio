@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BytePing — cybersecurity student, CTF player, and security researcher focused on web, API, ICS/OT, and UAV security.">
+  <meta name="description" content="BytePing is a cybersecurity student and CTF player with research interests in reverse engineering, binary analysis, software security, web, API, ICS/OT, and UAV security.">
   <meta name="theme-color" content="#f0eee8">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://byteping.xyz/">
   <meta property="og:title" content="BytePing / security notes">
-  <meta property="og:description" content="Cybersecurity student, CTF player, and security researcher.">
+  <meta property="og:description" content="Cybersecurity student and CTF player with interests in reverse engineering, binary analysis, and software security.">
   <meta property="og:image" content="https://byteping.xyz/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BytePing / security notes">
-  <meta name="twitter:description" content="Cybersecurity student, CTF player, and security researcher.">
+  <meta name="twitter:description" content="Cybersecurity student and CTF player with interests in reverse engineering, binary analysis, and software security.">
   <meta name="twitter:image" content="https://byteping.xyz/og-image.svg">
   <title>BytePing / security notes</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -25,7 +25,8 @@
   <div class="paper-noise" aria-hidden="true"></div>
   <header class="mobile-header">
     <a href="#top" class="wordmark">byteping<span>.xyz</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+    <nav id="mobile-site-nav" class="site-nav mobile-site-nav" aria-label="Mobile navigation"><a href="#about">about</a><a href="#achievements">CTF results</a><a href="#work">selected work</a><a href="#writeups">writeups</a><a href="#research">research direction</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
   </header>
 
   <div class="site-layout" id="top">
@@ -35,7 +36,7 @@
         <div class="portrait-wrap"><img src="https://avatars.githubusercontent.com/u/100138011?v=4" alt="BytePing GitHub profile picture" class="portrait"><span class="portrait-mark">BP</span></div>
         <p class="side-intro">Cybersecurity student and CTF player documenting what I learn about systems, bugs, and the space between them.</p>
         <div class="side-status"><span></span> currently in Delhi, India</div>
-        <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a class="active" href="#about">about</a><a href="#work">selected work</a><a href="#writeups">writeups</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a class="active" href="#about">about</a><a href="#achievements">CTF results</a><a href="#work">selected work</a><a href="#writeups">writeups</a><a href="#research">research direction</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
         <div class="side-links"><a href="https://github.com/Divk45" target="_blank" rel="noreferrer">github ↗</a><a href="https://www.linkedin.com/in/kashyap-divyanshu" target="_blank" rel="noreferrer">linkedin ↗</a><a href="mailto:kdivyanshu832@gmail.com">email ↗</a></div>
         <div class="side-footer"><span>© 2026 byteping</span><span>built by hand</span></div>
       </div>
@@ -45,12 +46,34 @@
       <section id="about" class="intro content-block">
         <p class="kicker">/ about.txt</p>
         <h1>Security work,<br><i>without the theatre.</i></h1>
-        <p class="lede">I’m BytePing. I study cybersecurity at NFSU Delhi, play CTFs with Rudra_Root, and spend time understanding how web applications, APIs, networks, and embedded systems break.</p>
+        <p class="lede">I’m BytePing, a cybersecurity student at NFSU Delhi and CTF player with Rudra_Root. I investigate how software works beneath the surface through reverse engineering, binary analysis, and practical security research, while continuing to explore web, API, network, and embedded systems security.</p>
         <div class="intro-meta"><span>looking for</span><strong>VAPT · application security · API security</strong></div>
       </section>
 
+      <section id="achievements" class="content-block achievements">
+        <div class="block-heading"><p class="kicker">/ competition log</p><span>team results, clearly credited</span></div>
+        <article class="achievement-feature">
+          <div class="achievement-topline"><span>team achievement</span><span>finals / 2026</span></div>
+          <h2>CRACCON Cyber War 2026</h2>
+          <p class="achievement-team">Team · <strong>Ek Vuln Do Exploit</strong></p>
+          <div class="achievement-awards">
+            <div><span>overall result</span><strong>1st Place Overall</strong></div>
+            <div><span>team recognition</span><strong>Best Red Team</strong></div>
+            <div><span>certificate held · not publicly shared</span><strong>Certificate of Participation</strong></div>
+          </div>
+          <p class="achievement-credit">Both results are team achievements from the CRACCON Cyber War 2026 finals.</p>
+          <div class="achievement-details">
+            <div class="achievement-placeholder"><b>Competition format</b><span>Attack-defense CTF.</span></div>
+            <div class="achievement-placeholder"><b>My role and contributions</b><span>I played on the attack side, attacking other teams.</span></div>
+            <div class="achievement-placeholder"><b>Challenges, tools, and methods</b><span>Add only the challenges and techniques you personally worked on.</span></div>
+            <div class="achievement-placeholder"><b>Team coordination</b><span>Add verified details about how the team coordinated.</span></div>
+          </div>
+        </article>
+        <div class="prior-results"><span>other listed CTF results</span><strong>1st / MYTHX</strong><strong>2nd / KASHI</strong><strong>3rd / RAD CTF</strong><em>team leader · Rudra_Root</em></div>
+      </section>
+
       <section id="work" class="content-block">
-        <div class="block-heading"><p class="kicker">/ selected work</p><span>things not on GitHub yet</span></div>
+        <div class="block-heading"><p class="kicker">/ selected work</p><span>projects + prototypes · internships listed separately</span></div>
         <div class="work-list">
           <article class="work-item"><div class="work-no">01</div><div><h2>ICSTwin</h2><p>A virtual twin of an industrial control network with switches, firewalls, and PLC logic. Planned next: simulated Modbus, DNP3, and IEC 61850 attacks and mapping to India’s CEA 2026 power-sector cybersecurity requirements.</p><div class="labels"><span>in progress</span><span>ICS / OT</span></div></div></article>
           <article class="work-item"><div class="work-no">02</div><div><h2>UAV command-link authentication</h2><p>Designing a MAVLink-integrated dual-layer authentication system: CNN-based RF fingerprinting plus CRYSTALS-Dilithium signatures. The design will be evaluated against a 20–100 ms real-time budget.</p><div class="labels"><span>in progress</span><span>UAV</span><span>post-quantum</span></div></div></article>
@@ -59,14 +82,26 @@
         </div>
       </section>
 
+      <section id="research" class="content-block research">
+        <div class="block-heading"><p class="kicker">/ research direction</p><span>interests, not claims of completed research</span></div>
+        <p class="research-intro">Questions I want to investigate through hands-on security work:</p>
+        <ul class="research-list">
+          <li><span>01</span>Binary Analysis</li>
+          <li><span>02</span>Software Reverse Engineering</li>
+          <li><span>03</span>Program Analysis and Decompilation</li>
+          <li><span>04</span>Human + LLM Reverse Engineering</li>
+          <li><span>05</span>LLM Security and Defenses</li>
+          <li><span>06</span>Software Security</li>
+        </ul>
+      </section>
+
       <section id="writeups" class="content-block">
         <div class="block-heading"><p class="kicker">/ field notes</p><span>step-by-step / root cause included</span></div>
         <div class="writeup-list">
           <a class="writeup-item" href="https://github.com/Divk45/MythX-CTF-Writeup" target="_blank" rel="noreferrer"><span class="writeup-no">W01</span><div><h2>MythX CTF</h2><p>31 challenges across prototype pollution, weak JWT secrets, SSTI, IDOR, mass assignment, path traversal, command injection, native exploitation, steganography, forensics, and OSINT.</p></div><span class="arrow">↗</span></a>
-          <div class="writeup-item muted-item"><span class="writeup-no">W02</span><div><h2>CRACCON '26</h2><p>19 challenges covering SSRF to AWS metadata, IAM escalation, S3 enumeration, Lambda secrets, SQLi, IDOR, JWT, signed RPC mass assignment, reverse engineering, and Git-history recovery.</p><small>public link not supplied</small></div></div>
-          <a class="writeup-item" href="https://github.com/Divk45/RAD-CTF-Writeup" target="_blank" rel="noreferrer"><span class="writeup-no">W03</span><div><h2>RAD 2.0 / VERGE '26</h2><p>Credential leakage, AES token forgery, Shamir secret sharing, zsteg, zero-width characters, Ghidra, ptrace bypass, DNS exfiltration, and timing-jitter covert channels.</p></div><span class="arrow">↗</span></a>
+          <div class="writeup-item muted-item"><span class="writeup-no">W02</span><div><h2>CRACCON Cyber War 2026</h2><p>19 challenges covering SSRF to AWS metadata, IAM escalation, S3 enumeration, Lambda secrets, SQLi, IDOR, JWT, signed RPC mass assignment, reverse engineering, and Git-history recovery.</p><small>public link not supplied</small></div></div>
+          <a class="writeup-item" href="https://github.com/Divk45/RAD-CTF-Writeup" target="_blank" rel="noreferrer"><span class="writeup-no">W03</span><div><h2>RAD CTF</h2><p>Credential leakage, AES token forgery, Shamir secret sharing, zsteg, zero-width characters, Ghidra, ptrace bypass, DNS exfiltration, and timing-jitter covert channels.</p></div><span class="arrow">↗</span></a>
         </div>
-        <div class="wins"><span>CTF results</span><strong>1st / MYTHX</strong><strong>2nd / KASHI</strong><strong>3rd / VERGE</strong><em>team leader · Rudra_Root</em></div>
       </section>
 
       <section id="experience" class="content-block experience">
